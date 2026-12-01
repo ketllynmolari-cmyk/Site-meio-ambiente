@@ -1,0 +1,27 @@
+PROJETO: PLANETAVIVO
+
+Arquivos:
+- index.html: estrutura e conteúdo do site.
+- style.css: cores, fontes, espaçamentos, cartões e adaptação para celular.
+- script.js: ações dos dois botões.
+- imagens/: quatro ilustrações SVG usadas no site.
+
+COMO ABRIR:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta meio_ambiente_site.
+3. Dê dois cliques em index.html para abrir no navegador.
+4. Para editar, abra os arquivos em um editor como Visual Studio Code.
+
+COMO EXPLICAR AO PROFESSOR:
+- HTML organiza os elementos: cabeçalho, navegação, seções, títulos, parágrafos, imagens e botões.
+- CSS define a aparência: cores, fontes, tamanhos, margens, cartões e layout responsivo.
+- JavaScript faz os botões funcionarem: um mostra dicas sustentáveis e o outro exibe uma mensagem.
+- As imagens são ilustrações SVG criadas para este projeto.
+
+REQUISITOS:
+- HTML e CSS: sim.
+- Pelo menos 5 parágrafos: sim.
+- 2 títulos principais: sim (os dois títulos h1/h2 das seções principais).
+- Pelo menos 2 botões: sim.
+- Pelo menos 4 imagens: sim (há 5 ilustrações SVG no projeto).
+- Estilização dos elementos: sim.
